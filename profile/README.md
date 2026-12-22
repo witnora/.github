@@ -1,13 +1,22 @@
 ## Witnora
 
-**Authorization and independent outcome verification for AI agent actions.**
+**AI products for the relationships that matter, with others and with yourself.**
 
-When an agent changes a real system — a refund, a cancellation, a billing or account
-change — Witnora checks authority **before** the write, executes through a boundary the
-customer controls, reads the result back through a **separate** read-only path, and
-issues a signed receipt that can be verified offline.
+- [**Ourever**](https://ourever.witnora.com), for the person you love
+- **Ahoya**, for the people you know
+- [**Dreamchime**](https://dreamchime.com), for the hours you sleep
 
-### Verify it yourself — no account, no network
+Founded by [Ziwei Guo](https://ziweiguo.com).
+
+### Open source from our earlier work
+
+[**witnora-framework**](https://github.com/witnora/witnora-framework) (Apache-2.0) checks what an
+AI agent is allowed to do before it acts and independently verifies the result afterwards.
+Coverage applies only to action paths that were declared, instrumented and reconciled. It is not a
+third-party certification.
+
+<details>
+<summary>Verify it yourself, with no account and no network</summary>
 
 ```bash
 git clone --depth 1 https://github.com/witnora/witnora-framework
@@ -17,18 +26,8 @@ PYTHONPATH=src python -m witnora_verifier.cli conformance ../../test-vectors/wit
 # {"overall":"PASS","passed":174,"failed":0,"networkUsed":false,...}
 ```
 
-### What is open
-
-[**witnora-framework**](https://github.com/witnora/witnora-framework) — Apache-2.0.
-Evidence schemas and canonical JSON, the customer-operated Gateway and Probe, integration
-SDKs, an MCP adapter, and an independent offline verifier with shared conformance vectors.
-
-### What this does not claim
-
-Coverage applies only to action paths that were declared, instrumented and reconciled.
-Witnora does not claim that an entire agent is reliable, does not observe paths that
-bypass the customer's control boundary, and is not a third-party certification.
+</details>
 
 ---
 
-Hosted product: [witnora.com](https://witnora.com) · Contact: ziwei@witnora.com
+[witnora.com](https://witnora.com) · ziwei@witnora.com
